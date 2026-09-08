@@ -65,7 +65,7 @@
 
 | 구분 | 링크 |
 | :--- | :--- |
-| **GitHub (재개발, 단독)** | https://github.com/SJLee-83/smart-mfg-ai-agent |
+| **GitHub (재개발)** | https://github.com/SJLee-83/smart-mfg-ai-agent |
 | **GitHub (해커톤 원본, 팀원 계정)** | https://github.com/YuYeongChan/factory_doctor-fanuc_agent |
 
 <br>
