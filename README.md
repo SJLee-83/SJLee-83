@@ -22,4 +22,4 @@
 
 ## 연락처
 
-greatsjlee@gmail.com
+E-MAIL: greatsjlee@gmail.com
