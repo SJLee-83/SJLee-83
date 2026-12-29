@@ -20,6 +20,13 @@
 | R-Mate | FANUC 매뉴얼 기반으로 알람 조치 가이드를 출처와 함께 답하는 RAG 에이전트 | 설계 및 개발 | [r-mate-fanuc-alarm-rag](https://github.com/SJLee-83/r-mate-fanuc-alarm-rag) |
 | AI-SkinView 챗봇 | 피부 분석 결과와 설문으로 맞춤 스킨케어 제품을 추천하는 챗봇 | 챗봇 설계와 개발 | [ai-skinview-chatbot](https://github.com/SJLee-83/ai-skinview-chatbot) |
 
+## 학부 프로젝트
+
+| 프로젝트 | 설명 | 보고서 |
+| :--- | :--- | :--- |
+| 컴퓨터시뮬레이션 | Simio로 행정복지센터 민원실을 모델링하고, 민원인 대기시간을 줄이는 창구 운영 대안을 검증 | [PDF](reports/computer_simulation_report.pdf) |
+| 경영경제데이터분석 | 2015년 담뱃값 인상이 담배 판매량에 준 단기 효과를 RDD로 분석 | [PDF](reports/business_economics_data_analysis_report.pdf) |
+
 ## 연락처
 
 E-MAIL: greatsjlee@gmail.com
